@@ -1,0 +1,250 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Skitourenguru",
+        "description": "Optional gleich die erste Tour angeben: Tour-ID, Link von skitourenguru.com oder Gipfelname. Weitere Touren fügst du später über \"Tour hinzufügen\" hinzu.",
+        "data": {
+          "tour": "Tour (ID, Link oder Name)"
+        }
+      },
+      "select": {
+        "title": "Tour auswählen",
+        "description": "{count} Touren gefunden.",
+        "data": {
+          "tour_id": "Tour"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Skitourenguru ist nicht erreichbar.",
+      "unknown_tour": "Eine Tour mit dieser ID gibt es bei Skitourenguru nicht.",
+      "no_match": "Keine Tour gefunden. Versuche es mit dem Gipfelnamen oder der Tour-ID."
+    },
+    "abort": {
+      "single_instance_allowed": "Skitourenguru ist bereits eingerichtet. Füge Touren über \"Tour hinzufügen\" hinzu."
+    }
+  },
+  "config_subentries": {
+    "tour": {
+      "entry_type": "Tour",
+      "initiate_flow": {
+        "user": "Tour hinzufügen"
+      },
+      "step": {
+        "user": {
+          "title": "Tour hinzufügen",
+          "description": "Tour-ID, Link (z. B. {example}) oder Gipfelname.",
+          "data": {
+            "tour": "Tour (ID, Link oder Name)"
+          }
+        },
+        "select": {
+          "title": "Tour auswählen",
+          "description": "{count} Touren gefunden.",
+          "data": {
+            "tour_id": "Tour"
+          }
+        }
+      },
+      "error": {
+        "cannot_connect": "Skitourenguru ist nicht erreichbar.",
+        "unknown_tour": "Eine Tour mit dieser ID gibt es bei Skitourenguru nicht.",
+        "no_match": "Keine Tour gefunden. Versuche es mit dem Gipfelnamen oder der Tour-ID."
+      },
+      "abort": {
+        "already_configured": "Diese Tour ist bereits eingerichtet."
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "risk": {
+        "name": "Lawinenrisiko",
+        "state_attributes": {
+          "status": {
+            "name": "Status",
+            "state": {
+              "valid": "Gültig",
+              "expired": "Abgelaufen",
+              "invalid": "Ungültig"
+            }
+          },
+          "category": {
+            "name": "Kategorie",
+            "state": {
+              "low": "Niedrig",
+              "elevated": "Erhöht",
+              "high": "Hoch"
+            }
+          },
+          "assessment": {
+            "name": "Bewertung"
+          },
+          "route_type": {
+            "name": "Routentyp"
+          },
+          "summit": {
+            "name": "Gipfel"
+          },
+          "summit_elevation": {
+            "name": "Gipfelhöhe"
+          },
+          "start": {
+            "name": "Start"
+          },
+          "start_elevation": {
+            "name": "Starthöhe"
+          },
+          "elevation_gain": {
+            "name": "Höhendifferenz"
+          },
+          "length": {
+            "name": "Routenlänge"
+          },
+          "ascent_time": {
+            "name": "Aufstiegszeit"
+          },
+          "difficulty": {
+            "name": "Schwierigkeit"
+          },
+          "popularity": {
+            "name": "Popularität"
+          },
+          "wildlife": {
+            "name": "Wildschutz"
+          },
+          "valid_from": {
+            "name": "Gültig ab"
+          },
+          "valid_to": {
+            "name": "Gültig bis"
+          },
+          "typical_ratings": {
+            "name": "Typische Bewertungen"
+          },
+          "url": {
+            "name": "Link"
+          }
+        }
+      },
+      "risk_level": {
+        "name": "Risikokategorie",
+        "state": {
+          "low": "Niedrig",
+          "elevated": "Erhöht",
+          "high": "Hoch"
+        }
+      },
+      "snow_depth": {
+        "name": "Schneehöhe",
+        "state_attributes": {
+          "minimum": {
+            "name": "Minimum"
+          },
+          "maximum": {
+            "name": "Maximum"
+          },
+          "coverage": {
+            "name": "Schneebedeckung"
+          },
+          "measured": {
+            "name": "Stand"
+          }
+        }
+      },
+      "snow_coverage": {
+        "name": "Schneebedeckung"
+      },
+      "danger_level": {
+        "name": "Gefahrenstufe Region",
+        "state_attributes": {
+          "level_name": {
+            "name": "Gefahrenstufe"
+          },
+          "region": {
+            "name": "Region"
+          },
+          "level_core": {
+            "name": "Stufe Kernzone"
+          },
+          "level_outside": {
+            "name": "Stufe ausserhalb"
+          },
+          "core_from": {
+            "name": "Kernzone ab"
+          },
+          "core_to": {
+            "name": "Kernzone bis"
+          },
+          "core_aspects": {
+            "name": "Expositionen Kernzone"
+          },
+          "problems": {
+            "name": "Lawinenprobleme"
+          },
+          "summary": {
+            "name": "Zusammenfassung"
+          },
+          "published": {
+            "name": "Veröffentlicht"
+          },
+          "valid_to": {
+            "name": "Gültig bis"
+          },
+          "url": {
+            "name": "Lawinenwarndienst"
+          }
+        }
+      },
+      "cruxes": {
+        "name": "Schlüsselstellen",
+        "state_attributes": {
+          "cruxes": {
+            "name": "Schlüsselstellen"
+          },
+          "highest_class": {
+            "name": "Höchste Stufe"
+          },
+          "ski_depot": {
+            "name": "Skidepot"
+          },
+          "track_length": {
+            "name": "Tracklänge"
+          },
+          "profile": {
+            "name": "Höhenprofil"
+          }
+        }
+      },
+      "difficulty": {
+        "name": "Schwierigkeit"
+      },
+      "valid_to": {
+        "name": "Bewertung gültig bis",
+        "state_attributes": {
+          "valid_from": {
+            "name": "Gültig ab"
+          },
+          "bulletin": {
+            "name": "Bulletin"
+          },
+          "revision": {
+            "name": "Revision"
+          }
+        }
+      },
+      "calculated": {
+        "name": "Berechnet"
+      },
+      "status": {
+        "name": "Status der Bewertung",
+        "state": {
+          "valid": "Gültig",
+          "expired": "Abgelaufen",
+          "invalid": "Ungültig"
+        }
+      }
+    }
+  }
+}

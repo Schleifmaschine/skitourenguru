@@ -1,0 +1,250 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Skitourenguru",
+        "description": "Optionally enter the first tour right away: tour ID, link from skitourenguru.com or summit name. Add more tours later via \"Add tour\".",
+        "data": {
+          "tour": "Tour (ID, link or name)"
+        }
+      },
+      "select": {
+        "title": "Select tour",
+        "description": "{count} tours found.",
+        "data": {
+          "tour_id": "Tour"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Skitourenguru is not reachable.",
+      "unknown_tour": "Skitourenguru has no tour with this ID.",
+      "no_match": "No tour found. Try the summit name or the tour ID."
+    },
+    "abort": {
+      "single_instance_allowed": "Skitourenguru is already set up. Add tours via \"Add tour\"."
+    }
+  },
+  "config_subentries": {
+    "tour": {
+      "entry_type": "Tour",
+      "initiate_flow": {
+        "user": "Add tour"
+      },
+      "step": {
+        "user": {
+          "title": "Add tour",
+          "description": "Tour ID, link (e.g. {example}) or summit name.",
+          "data": {
+            "tour": "Tour (ID, link or name)"
+          }
+        },
+        "select": {
+          "title": "Select tour",
+          "description": "{count} tours found.",
+          "data": {
+            "tour_id": "Tour"
+          }
+        }
+      },
+      "error": {
+        "cannot_connect": "Skitourenguru is not reachable.",
+        "unknown_tour": "Skitourenguru has no tour with this ID.",
+        "no_match": "No tour found. Try the summit name or the tour ID."
+      },
+      "abort": {
+        "already_configured": "This tour is already set up."
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "risk": {
+        "name": "Avalanche risk",
+        "state_attributes": {
+          "status": {
+            "name": "Status",
+            "state": {
+              "valid": "Valid",
+              "expired": "Expired",
+              "invalid": "Invalid"
+            }
+          },
+          "category": {
+            "name": "Category",
+            "state": {
+              "low": "Low",
+              "elevated": "Elevated",
+              "high": "High"
+            }
+          },
+          "assessment": {
+            "name": "Assessment"
+          },
+          "route_type": {
+            "name": "Route type"
+          },
+          "summit": {
+            "name": "Summit"
+          },
+          "summit_elevation": {
+            "name": "Summit elevation"
+          },
+          "start": {
+            "name": "Start"
+          },
+          "start_elevation": {
+            "name": "Start elevation"
+          },
+          "elevation_gain": {
+            "name": "Elevation gain"
+          },
+          "length": {
+            "name": "Route length"
+          },
+          "ascent_time": {
+            "name": "Ascent time"
+          },
+          "difficulty": {
+            "name": "Difficulty"
+          },
+          "popularity": {
+            "name": "Popularity"
+          },
+          "wildlife": {
+            "name": "Wildlife protection"
+          },
+          "valid_from": {
+            "name": "Valid from"
+          },
+          "valid_to": {
+            "name": "Valid until"
+          },
+          "typical_ratings": {
+            "name": "Typical ratings"
+          },
+          "url": {
+            "name": "Link"
+          }
+        }
+      },
+      "risk_level": {
+        "name": "Risk category",
+        "state": {
+          "low": "Low",
+          "elevated": "Elevated",
+          "high": "High"
+        }
+      },
+      "snow_depth": {
+        "name": "Snow depth",
+        "state_attributes": {
+          "minimum": {
+            "name": "Minimum"
+          },
+          "maximum": {
+            "name": "Maximum"
+          },
+          "coverage": {
+            "name": "Snow coverage"
+          },
+          "measured": {
+            "name": "Measured"
+          }
+        }
+      },
+      "snow_coverage": {
+        "name": "Snow coverage"
+      },
+      "danger_level": {
+        "name": "Regional danger level",
+        "state_attributes": {
+          "level_name": {
+            "name": "Danger level"
+          },
+          "region": {
+            "name": "Region"
+          },
+          "level_core": {
+            "name": "Level core zone"
+          },
+          "level_outside": {
+            "name": "Level outside"
+          },
+          "core_from": {
+            "name": "Core zone from"
+          },
+          "core_to": {
+            "name": "Core zone to"
+          },
+          "core_aspects": {
+            "name": "Core zone aspects"
+          },
+          "problems": {
+            "name": "Avalanche problems"
+          },
+          "summary": {
+            "name": "Summary"
+          },
+          "published": {
+            "name": "Published"
+          },
+          "valid_to": {
+            "name": "Valid until"
+          },
+          "url": {
+            "name": "Avalanche warning service"
+          }
+        }
+      },
+      "cruxes": {
+        "name": "Cruxes",
+        "state_attributes": {
+          "cruxes": {
+            "name": "Cruxes"
+          },
+          "highest_class": {
+            "name": "Highest class"
+          },
+          "ski_depot": {
+            "name": "Ski depot"
+          },
+          "track_length": {
+            "name": "Track length"
+          },
+          "profile": {
+            "name": "Elevation profile"
+          }
+        }
+      },
+      "difficulty": {
+        "name": "Difficulty"
+      },
+      "valid_to": {
+        "name": "Assessment valid until",
+        "state_attributes": {
+          "valid_from": {
+            "name": "Valid from"
+          },
+          "bulletin": {
+            "name": "Bulletin"
+          },
+          "revision": {
+            "name": "Revision"
+          }
+        }
+      },
+      "calculated": {
+        "name": "Calculated"
+      },
+      "status": {
+        "name": "Assessment status",
+        "state": {
+          "valid": "Valid",
+          "expired": "Expired",
+          "invalid": "Invalid"
+        }
+      }
+    }
+  }
+}

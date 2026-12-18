@@ -1,0 +1,46 @@
+{
+  "entity": {
+    "sensor": {
+      "risk": {
+        "default": "mdi:ski"
+      },
+      "risk_level": {
+        "default": "mdi:help-circle-outline",
+        "state": {
+          "low": "mdi:shield-check",
+          "elevated": "mdi:alert",
+          "high": "mdi:alert-octagon"
+        }
+      },
+      "snow_depth": {
+        "default": "mdi:snowflake"
+      },
+      "snow_coverage": {
+        "default": "mdi:texture-box"
+      },
+      "danger_level": {
+        "default": "mdi:alert-rhombus"
+      },
+      "cruxes": {
+        "default": "mdi:target"
+      },
+      "difficulty": {
+        "default": "mdi:image-filter-hdr"
+      },
+      "valid_to": {
+        "default": "mdi:calendar-clock"
+      },
+      "calculated": {
+        "default": "mdi:update"
+      },
+      "status": {
+        "default": "mdi:check-circle",
+        "state": {
+          "valid": "mdi:check-circle",
+          "expired": "mdi:timer-sand",
+          "invalid": "mdi:close-circle"
+        }
+      }
+    }
+  }
+}
